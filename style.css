@@ -1,0 +1,52 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+nav{
+    background-color: black;
+    color: cornsilk;
+    padding: 15px;
+}
+h1,li,ul{
+    display: inline;
+}
+ul{
+    margin-left: 60%;
+}
+li:hover{
+    color: darkgray;
+    cursor: pointer;
+}
+input{
+     width:60%;
+    padding:15px;
+}   
+.searchbar{
+    padding:50px;
+    text-align:center;
+}
+.box{
+    
+     width:220px;
+    border:black solid 2px;
+    display:inline-block;
+    
+}
+.box:hover{
+    background-color: darkgray;
+    color:azure;
+
+}
+.products{
+    text-align:center;
+}
+.aboutus{
+    padding:15px;
+    text-align:center;
+    background-color:beige;
+}
+.contactus{
+    background-color:black;
+    color:azure;
+}
+
